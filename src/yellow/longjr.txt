@@ -1,0 +1,17 @@
+engine/battle/core.asm:2191
+engine/math/multiply_divide.asm:131
+engine/battle/core.asm:1525
+engine/gfx/animated_objects.asm:156
+engine/gfx/animated_objects.asm:158
+engine/gfx/animated_objects.asm:224
+engine/gfx/animated_objects.asm:228
+engine/gfx/sprite_oam.asm:38
+engine/items/item_effects.asm:332
+engine/overworld/sprite_collisions.asm:202
+gg/color.asm:497
+gg/color.asm:499
+gg/sprites.asm:334
+gg/sprites.asm:680
+gg/video.asm:293
+gg/video.asm:395
+gg/sprites.asm:280
